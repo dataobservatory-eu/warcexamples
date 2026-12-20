@@ -1,0 +1,29 @@
+---
+title: "Legal & Privacy"
+---
+
+## Publisher
+
+This experimental website is published by Reprex B.V., a company registered in the Netherlands.
+
+Compnay website: <https://reprex.nl/>
+
+## Purpose
+
+The Experimental Collections are experimental digital collections maintained for research, software development, demonstration and digital preservation purposes.
+
+The collection is published at its canonical address, <https://demo.reprex.nl/collections/>.
+
+## Copyright and reuse
+
+The rights and reuse conditions of individual collection items are documented alongside their descriptions where applicable. The publication of a resource does not in itself imply permission for unrestricted reuse.
+
+## Privacy
+
+This website is intended to provide access to experimental materials without requiring visitor registration.
+
+The hosting infrastructure may process technical access information, including IP addresses, for operational and security purposes.
+
+## Contact
+
+For enquiries concerning the collection, its contents, rights or privacy, please contact the publisher through <https://reprex.nl/>.

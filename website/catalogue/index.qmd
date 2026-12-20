@@ -1,0 +1,17 @@
+---
+title: "Experimental Collections"
+format:
+  html:
+    embed-resources: true
+    toc: false
+---
+
+The experimental collections published by Reprex support research, software development, demonstration and digital preservation.
+
+## Collections
+
+- [Dēliņi Collection](https://demo.reprex.nl/collections/delini/): Photographic records documenting cultural heritage objects and archival materials.
+
+---
+
+© 2026 [Reprex B.V.](https://reprex.nl/)
