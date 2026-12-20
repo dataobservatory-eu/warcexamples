@@ -5,8 +5,14 @@ project:
     - assets/
 
 website:
-  title: "Dēliņi"
+  title: "Dēliņi Collection"
+  site-url: https://demo.reprex.nl/collections/delini/
   favicon: assets/reprex.svg
+  page-footer:
+    left: "© 2026 Reprex B.V."
+    right:
+      - text: "Legal & Privacy"
+        href: legal.qmd
   navbar:
     background: "#00348A"
     foreground: "#FFFFFF"
