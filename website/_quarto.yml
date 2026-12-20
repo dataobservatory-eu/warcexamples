@@ -1,14 +1,27 @@
 project:
   type: website
   output-dir: _site
+
 website:
-  title: "Experimental Web Collection"
+  title: "Dēliņi"
+  favicon: assets/reprex.svg
   navbar:
+    logo: assets/reprex.svg
+    background: "#00348A"
+    foreground: "#FFFFFF"
     left:
       - href: index.qmd
         text: Home
       - href: collection/index.qmd
         text: Collection
+    right:
+      - icon: github
+        href: https://github.com/dataobservatory-eu/warcexample
+
 format:
   html:
-    theme: default
+    theme: [default, reprex.scss]
+    toc: false
+
+execute:
+  enabled: false

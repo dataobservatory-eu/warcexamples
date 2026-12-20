@@ -2,4 +2,12 @@
 title: "Collection"
 ---
 
-The collection is initially empty. Items will be introduced in documented releases.
+## Collection description
+
+This collection brings together photographic records documenting cultural heritage objects and archival materials associated with Dēliņi.
+
+Individual collection items will be introduced progressively, together with their documentary descriptions and digital representations.
+
+## Collection items
+
+The collection has been established but does not yet contain published items.

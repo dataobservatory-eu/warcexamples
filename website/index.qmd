@@ -1,7 +1,19 @@
 ---
-title: "Experimental Web Collection"
+title: "Dēliņi"
 ---
 
-A growing collection for web archiving and semantic interoperability experiments.
+## About the collection
 
-[Collection](collection/index.qmd)
+Dēliņi is an experimental digital collection of photographic records documenting cultural heritage objects and archival materials.
+
+The collection is developed progressively to support the development, testing and demonstration of tools for documentary description, semantic interoperability, web archiving and digital preservation.
+
+The photographic materials originate from documentary activities and have previously been used in the development of Betwixt.
+
+## Explore the collection
+
+[Browse the collection](collection/index.qmd).
+
+## About the experiment
+
+The successive published states of this website are intended to be independently captured and preserved as web archives. The website and its archived representations form part of the experimental materials distributed through the `warcexample` R package.
