@@ -1,0 +1,5 @@
+---
+title: "Collection"
+---
+
+The collection is initially empty. Items will be introduced in documented releases.

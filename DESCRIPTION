@@ -1,0 +1,9 @@
+Package: warcexample
+Type: Package
+Title: Fixtures for Web Archive Research
+Version: 0.0.0.9000
+Description: Experimental web archive fixtures and documented source collections.
+Encoding: UTF-8
+Suggests: knitr, rmarkdown, testthat (>= 3.0.0)
+VignetteBuilder: knitr
+Config/testthat/edition: 3

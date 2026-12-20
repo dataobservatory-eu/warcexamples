@@ -1,0 +1,14 @@
+project:
+  type: website
+  output-dir: _site
+website:
+  title: "Experimental Web Collection"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: collection/index.qmd
+        text: Collection
+format:
+  html:
+    theme: default
