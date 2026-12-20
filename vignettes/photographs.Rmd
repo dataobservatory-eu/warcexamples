@@ -70,3 +70,41 @@ We distinguish between the cultural heritage entity being documented, the photog
 A photograph may be instantiated in several digital formats. A documentary description may be communicated through HTML and RDF serialised as Turtle. These representations may have different technical characteristics, identifiers and preservation requirements.
 
 Their relationships must be established through documented provenance and contextual evidence, rather than inferred solely from filenames, file formats or directory membership.
+
+## Information objects
+
+The OAIS reference model distinguishes between a *Data Object* and the *Information Object* that can be understood through the association of that Data Object with its *Representation Information*. A digital file is therefore not, in itself, sufficient to ensure that the information it carries remains intelligible.
+
+Representation Information enables the interpretation of a Data Object. In the case of a digital photograph, this includes information about its encoding, file format, compression, colour representation and other technical characteristics necessary for its interpretation. Representation Information may itself require further Representation Information, forming a Representation Network.
+
+### Photographic information
+
+The original camera RAW files and their subsequent JPEG, PNG, TIFF and WebP derivatives provide an opportunity to investigate the relationship between information and its digital representations.
+
+These files may originate from the same photographic activity without carrying identical information. Differences in resolution, colour depth, compression, cropping, embedded metadata and image processing may affect the information available to their users.
+
+We therefore do not assume that transformations between image formats preserve all the information contained in the source Data Object. Instead, we document the transformations and investigate which characteristics are retained, modified or lost.
+
+### Documentary descriptions
+
+The descriptions accompanying the photographs constitute additional information objects. They may contain information about the depicted cultural heritage entities, the photographic activity, the photographer, the circumstances of documentation and the subsequent management of the photographic records.
+
+We intend to publish these descriptions in both human-readable HTML and machine-readable RDF serialised as Turtle. Although these representations may communicate overlapping information, we do not assume their informational equivalence.
+
+The interpretation of an RDF description requires Representation Information extending beyond its serialisation format. It also requires knowledge of the vocabularies, ontologies and identifiers used to express its statements.
+
+### The designated community
+
+In OAIS terminology, the intelligibility of preserved information is considered in relation to a Designated Community and its Knowledge Base.
+
+For our experimental collection, we envisage a Designated Community comprising researchers, cultural heritage professionals, archivists and software developers working with digital documentary resources.
+
+The documentation accompanying the collection should enable members of this community to interpret its information objects without requiring undocumented knowledge of their original creation or subsequent processing.
+
+### Information preservation
+
+The preservation of our experimental collection consequently requires more than the retention of its digital files. It requires the preservation of sufficient Representation Information, documentary context and provenance to support their continued interpretation.
+
+The experiment investigates how much of this information can be communicated through a website, retained through independent web archival capture, and subsequently recovered from WARC and WACZ files.
+
+We distinguish between information available in the original collection, information made available through web publication, information retained through archival capture and information recoverable through subsequent processing. These distinctions provide the basis for evaluating the completeness and limitations of our archival fixtures.
