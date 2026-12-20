@@ -3,3 +3,5 @@
 ^docs$
 ^\.github$
 ^README\.Rmd$
+^_pkgdown\.yml$
+^pkgdown$
