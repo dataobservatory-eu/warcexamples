@@ -1,0 +1,23 @@
+/*-- scss:defaults --*/
+
+$primary: #007CBB;
+$secondary: #4EC0E4;
+$link-color: #007CBB;
+$headings-color: #00348A;
+$success: #00843A;
+$danger: #DB001C;
+$warning: #E88500;
+
+/*-- scss:rules --*/
+
+.navbar .nav-link {
+  display: flex;
+  align-items: center;
+}
+
+.navbar .nav-link img[src$="reprex-inverse.svg"] {
+  width: 18px;
+  height: 18px;
+  display: inline-block;
+  transform: translateY(-3px);
+}

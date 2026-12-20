@@ -1,0 +1,36 @@
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - assets/
+
+website:
+  title: "Experimental Collections"
+  site-url: https://demo.reprex.nl/collections/
+  favicon: assets/reprex.svg
+  page-footer:
+    left: "© 2026 Reprex B.V."
+    right:
+      - text: "Legal & Privacy"
+        href: legal.qmd
+  navbar:
+    background: "#00348A"
+    foreground: "#FFFFFF"
+    left:
+      - href: index.qmd
+        text: Home
+      - href: collection/index.qmd
+        text: Collection
+    right:
+      - text: "![](assets/reprex-inverse.svg){width=24px}"
+        href: https://reprex.nl/
+      - icon: github
+        href: https://github.com/dataobservatory-eu/warcexample
+
+format:
+  html:
+    theme: [default, reprex.scss]
+    toc: false
+
+execute:
+  enabled: false
