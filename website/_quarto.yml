@@ -1,12 +1,13 @@
 project:
   type: website
   output-dir: _site
+  resources:
+    - assets/
 
 website:
   title: "Dēliņi"
   favicon: assets/reprex.svg
   navbar:
-    logo: assets/reprex.svg
     background: "#00348A"
     foreground: "#FFFFFF"
     left:
@@ -15,6 +16,8 @@ website:
       - href: collection/index.qmd
         text: Collection
     right:
+      - text: "![](assets/reprex-inverse.svg){width=24px}"
+        href: https://reprex.nl/
       - icon: github
         href: https://github.com/dataobservatory-eu/warcexample
 

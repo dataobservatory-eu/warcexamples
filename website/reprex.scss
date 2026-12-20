@@ -10,6 +10,14 @@ $warning: #E88500;
 
 /*-- scss:rules --*/
 
-.navbar-logo {
-  max-height: 42px;
+.navbar .nav-link {
+  display: flex;
+  align-items: center;
+}
+
+.navbar .nav-link img[src$="reprex-inverse.svg"] {
+  width: 18px;
+  height: 18px;
+  display: inline-block;
+  transform: translateY(-3px);
 }
