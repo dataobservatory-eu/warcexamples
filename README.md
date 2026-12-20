@@ -89,3 +89,20 @@ The `warcexamples` package is intended to facilitate the discovery,
 retrieval and reuse of these externally preserved archival fixtures
 without requiring all experimental materials to be distributed with the
 R package itself.
+
+## Release strategy
+
+The package follows a fixture-driven development and release strategy.
+During initial development, package releases are coordinated with
+successive documented publication states of the experimental collection.
+
+Each release introduces new archival fixtures, associated functionality,
+documentation and tests. Previously released fixtures remain
+persistently accessible through Zenodo and provide reference materials
+for regression testing and reproducible research.
+
+The initial release (0.1.0) establishes the documentary and technical
+baseline of a digital collection before the publication of its first
+collection item. Subsequent releases progressively introduce documentary
+resources, media formats, digital instantiations and semantic
+representations of increasing complexity.
