@@ -1,0 +1,43 @@
+---
+title: "From a Living Website to an Archived Record Set"
+output: rmarkdown::html_vignette
+vignette: >
+  %\VignetteIndexEntry{From a Living Website to an Archived Record Set}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+## Purpose
+
+This experimental collection will grow through documented publication states. Independent web archive captures will provide fixtures for reading, extraction, identification and semantic description.
+
+## Documentary boundaries
+
+Distinguish the heritage entity, its description, its HTML and RDF representations, its media resources, the published collection state, the capture and the extracted files. These are not automatically identical archival entities.
+
+## OAIS perspective
+
+The experiment will document Content Information and Representation Information, together with reference, provenance, context, fixity and access rights information. WARC and WACZ provide packaging mechanisms; neither is automatically an OAIS Archival Information Package. The intended preservation scope and designated community remain to be defined.
+
+## Records in Contexts
+
+Following RiC-FAD (ICA, 2023), preserve evidence of original arrangement, provenance and interconnected contexts. Distinguish observed facts from archival interpretation. RiC-O mappings will be developed for candidate Record Sets, Records, Instantiations, Activities and Agents, rather than assigned mechanically from file extensions.
+
+## Growing collection and capture history
+
+Each item will have a stable landing page, a Turtle description and a documented media resource. Successive releases will introduce items without silently replacing earlier evidence. Capture and publication times will be recorded separately.
+
+## Representation and content negotiation
+
+Initially, HTML and Turtle will be accessible at distinct URLs. A later HTTP experiment may serve alternative representations using content negotiation. Capture completeness must be observed rather than assumed.
+
+## Reuse and verification
+
+Source manifests, release identifiers, capture manifests and fixity observations will support independent comparison by warc, fscontext, gitless, dataset, ntriples and wikibaser.
+
+## References to complete
+
+- ICA EGAD (2023), Records in Contexts: Foundations of Archival Description, version 1.0.
+- RiC-O: select and document the ontology version.
+- OAIS: select and document the applicable ISO 14721 edition.
+- ISO 28500:2017 and the applicable WACZ specification.

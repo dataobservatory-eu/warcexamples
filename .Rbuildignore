@@ -1,0 +1,7 @@
+^data-raw$
+^website$
+^docs$
+^\.github$
+^README\.Rmd$
+^_pkgdown\.yml$
+^pkgdown$

@@ -1,0 +1,110 @@
+---
+title: "From Photographic Records to Web Archives"
+output: rmarkdown::html_vignette
+vignette: >
+  %\VignetteIndexEntry{From Photographic Records to Web Archives}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+```{r, include = FALSE}
+knitr::opts_chunk$set(
+  collapse = TRUE,
+  comment = "#>"
+)
+```
+
+```{r setup}
+library(warcexample)
+```
+
+## Introduction
+
+The `warcexample` package provides a documented, progressively evolving digital collection for the development, testing and demonstration of tools for web archiving, digital preservation, documentary description and semantic interoperability.
+
+Rather than assembling unrelated examples of Web ARChive (WARC) and Web Archive Collection Zipped (WACZ) files, we establish a small experimental collection with a known documentary history. The collection is published as a website and independently captured at different stages of its development.
+
+The experiment distinguishes between the creation of digital resources, their publication, their archival capture and their subsequent retrieval, identification and interpretation.
+
+Our methodological framework draws on the Open Archival Information System (OAIS) reference model, Records in Contexts -- Foundations of Archival Description (RiC-FAD), and the Records in Contexts Ontology (RiC-O).
+
+
+## The experimental collection
+
+The initial collection builds on photographic materials previously used in the demonstration and development of Betwixt. These photographs document cultural heritage objects and archival materials associated with Dēliņi.
+
+The reuse of these materials across software packages allows us to investigate different aspects of the same documentary resources without repeatedly establishing their identity, provenance and intellectual context.
+
+The photographs originate from our own documentary activities. The availability of the original camera RAW files allows us to document the relationship between photographic capture and subsequent digital representations, including JPEG, PNG, TIFF and WebP files.
+
+## A growing digital collection
+
+The experimental website is not conceived as a finished publication, but as a growing digital collection. In this package we demonstrate the creation, documentation, and web archiving of a small collection. 
+
+At different points in time, new documentary resources, descriptions and digital representations are introduced into the collection. Existing resources may acquire additional representations, revised descriptions or new contextual relationships.
+
+The history of the collection is therefore not limited to changes in its membership. It also includes changes in its intellectual description, technical representation and published arrangement.
+
+
+Placeholder for adding the image resource, showing it and describing it, how we actually generate the html files. The purpose of this vignette is to show the logic of building and archiving the collection. The actual archival description and various time capsules of their actual state will be described in a separate vignette. 
+
+### Item 1
+
+Lorem ipsum
+
+### Item 2
+
+Lorem Ipsum
+
+
+### Connection to archival standards
+
+Following RiC-FAD, we distinguish the intellectual arrangement of records from their physical or technical storage arrangements. The directory structure of the website provides evidence of one particular arrangement, but does not exhaust the contextual relationships among its resources.
+
+Successive archival captures provide evidence of the collection as it was accessible through the web at particular points in time. They do not necessarily provide complete representations of the underlying collection.
+
+## Documentary identity
+
+We distinguish between the cultural heritage entity being documented, the photographic record, its digital instantiations, the documentary description and the representations through which that description is communicated.
+
+A photograph may be instantiated in several digital formats. A documentary description may be communicated through HTML and RDF serialised as Turtle. These representations may have different technical characteristics, identifiers and preservation requirements.
+
+Their relationships must be established through documented provenance and contextual evidence, rather than inferred solely from filenames, file formats or directory membership.
+
+## Information objects
+
+The OAIS reference model distinguishes between a *Data Object* and the *Information Object* that can be understood through the association of that Data Object with its *Representation Information*. A digital file is therefore not, in itself, sufficient to ensure that the information it carries remains intelligible.
+
+Representation Information enables the interpretation of a Data Object. In the case of a digital photograph, this includes information about its encoding, file format, compression, colour representation and other technical characteristics necessary for its interpretation. Representation Information may itself require further Representation Information, forming a Representation Network.
+
+### Photographic information
+
+The original camera RAW files and their subsequent JPEG, PNG, TIFF and WebP derivatives provide an opportunity to investigate the relationship between information and its digital representations.
+
+These files may originate from the same photographic activity without carrying identical information. Differences in resolution, colour depth, compression, cropping, embedded metadata and image processing may affect the information available to their users.
+
+We therefore do not assume that transformations between image formats preserve all the information contained in the source Data Object. Instead, we document the transformations and investigate which characteristics are retained, modified or lost.
+
+### Documentary descriptions
+
+The descriptions accompanying the photographs constitute additional information objects. They may contain information about the depicted cultural heritage entities, the photographic activity, the photographer, the circumstances of documentation and the subsequent management of the photographic records.
+
+We intend to publish these descriptions in both human-readable HTML and machine-readable RDF serialised as Turtle. Although these representations may communicate overlapping information, we do not assume their informational equivalence.
+
+The interpretation of an RDF description requires Representation Information extending beyond its serialisation format. It also requires knowledge of the vocabularies, ontologies and identifiers used to express its statements.
+
+### The designated community
+
+In OAIS terminology, the intelligibility of preserved information is considered in relation to a Designated Community and its Knowledge Base.
+
+For our experimental collection, we envisage a Designated Community comprising researchers, cultural heritage professionals, archivists and software developers working with digital documentary resources.
+
+The documentation accompanying the collection should enable members of this community to interpret its information objects without requiring undocumented knowledge of their original creation or subsequent processing.
+
+### Information preservation
+
+The preservation of our experimental collection consequently requires more than the retention of its digital files. It requires the preservation of sufficient Representation Information, documentary context and provenance to support their continued interpretation.
+
+The experiment investigates how much of this information can be communicated through a website, retained through independent web archival capture, and subsequently recovered from WARC and WACZ files.
+
+We distinguish between information available in the original collection, information made available through web publication, information retained through archival capture and information recoverable through subsequent processing. These distinctions provide the basis for evaluating the completeness and limitations of our archival fixtures.
