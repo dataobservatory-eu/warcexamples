@@ -1,0 +1,18 @@
+---
+title: "Collection Changelog"
+---
+
+The changelog documents intended changes to successive published states of the Dēliņi Collection. It provides a reference against which independently observed changes in archived representations of the collection can be compared.
+
+## Version 0.1.0
+
+Initial publication of the experimental collection without collection items.
+
+| Resource | Change | Description |
+|---|---|---|
+| `index.html` | Added | Collection homepage |
+| `collection/index.html` | Added | Empty collection inventory |
+| `legal.html` | Added | Publication, rights and privacy information |
+| `changelog.html` | Added | Collection publication history |
+| `assets/reprex.svg` | Added | Publisher logo |
+| `assets/reprex-inverse.svg` | Added | Navigation logo |

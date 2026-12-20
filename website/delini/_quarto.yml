@@ -21,6 +21,8 @@ website:
         text: Home
       - href: collection/index.qmd
         text: Collection
+      - href: changelog.qmd
+        text: Changelog
     right:
       - text: "![](assets/reprex-inverse.svg){width=24px}"
         href: https://reprex.nl/
