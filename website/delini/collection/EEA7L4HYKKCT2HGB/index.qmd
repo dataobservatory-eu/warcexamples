@@ -1,0 +1,17 @@
+---
+title: "Bed (BDM 5746)"
+---
+
+A photograph of the bed exhibited in the master bedroom of the Dēliņi farmhouse (BDM 8068). The bed was collected in Vidzeme and is displayed with a colourful textile blanket typical of Northern Kurzeme, a mattress and a pillow. From the [Collection of the Dēliņi Farmstead Digital Twin](https://reprexbase.eu/fu/Item:Q7361). The depicted bed is held in the the collection of the Ethnographic Open-Air Museum of Latvia. 
+
+Photographer: Daniel Antal.
+
+## Structured information
+
+- [Machine-readable description (EDM/Turtle)](EEA7V7VISCIIV3MS.ttl)
+
+## Identifiers
+
+- ISCC Content-Code: `ISCC:EEA7L4HYKKCT2HGB`
+- ISCC Instance-Code (PNG thumbnail): `ISCC:IAAZAWZF2IQZVFXH`
+- ISCC Instance-Code (TIF thumbnail): `ISCC:IAA7YAO3GV6HHAR4`

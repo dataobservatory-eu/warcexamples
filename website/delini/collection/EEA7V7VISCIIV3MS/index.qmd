@@ -1,0 +1,20 @@
+---
+title: "sash (BDM zpn 8246; detail)"
+---
+
+![sash (BDM zpn 8246; detail)](P7101561_thumbnail.png){fig-align="left"}
+
+A photograph of a detail of the sash (BDM zpn 8246) is a pink, red and black tablet-woven sash which, according to the list of inventory, was used as reins. It is exhibited in the bedroom of the Dēliņi farmhouse (BDM 8068). From the Collection of the Ethnographic Open-Air Museum of Latvia and the [Collection of the Dēliņi Farmstead Digital Twin](https://reprexbase.eu/fu/Item:Q7361).
+
+Photographer: Daniel Antal.
+
+## Structured information
+
+- [Reprexbase record](https://reprexbase.eu/fu/Item:Q7366)
+- [Machine-readable description (EDM/Turtle)](EEA7V7VISCIIV3MS.ttl)
+
+## Identifiers
+
+- ISCC Content-Code: `ISCC:EEA7V7VISCIIV3MS`
+- ISCC Instance-Code (PNG thumbnail): `ISCC:IAAVEPMP7DAIOFT3`
+- Finno-Ugric Data Sharing Space: `Q7366`

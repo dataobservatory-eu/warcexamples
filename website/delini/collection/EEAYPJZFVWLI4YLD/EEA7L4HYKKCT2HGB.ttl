@@ -1,0 +1,31 @@
+@base <https://demo.reprex.nl/collections/delini/> .
+@prefix edm: <http://www.europeana.eu/schemas/edm/> .
+@prefix ore: <http://www.openarchives.org/ore/terms/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<collection/EEAYPJZFVWLI4YLD/#record>
+    a edm:ProvidedCHO ;
+    dc:title "Dēliņi farmstead: farmhouse, frontal view with well (photo)"@en ;
+    dc:description "Photograph taken in 2026 showing a frontal view of the main housing unit of the Dēliņi farmstead, built in 1884 in Lūžņa on the Livonian Coast and moved to the Latvian Ethnographic Open-Air Museum in 1971."@en ;
+    dc:identifier "ISCC:EEAYPJZFVWLI4YLD" ;
+    dc:type "Photograph"@en ;
+    dc:creator <https://reprexbase.eu/fu/Item:Q4785> ;
+    dc:subject <https://reprexbase.eu/fu/Item:Q7328> ;
+    dc:date "2026" ;
+    dcterms:isPartOf <https://reprexbase.eu/fu/Item:Q7361> ;
+    rdfs:seeAlso <https://reprexbase.eu/fu/Item:Q7362> ;
+    edm:type "IMAGE" .
+
+<assets/photographs/P7101565_thumbnail.jpg>
+    a edm:WebResource ;
+    dc:format "image/jpeg" ;
+    dc:identifier "ISCC:IAAZQPREVLFFCDEQ" .
+
+<collection/EEAYPJZFVWLI4YLD/#aggregation>
+    a ore:Aggregation ;
+    edm:aggregatedCHO <collection/EEAYPJZFVWLI4YLD/#record> ;
+    edm:isShownAt <collection/EEAYPJZFVWLI4YLD/> ;
+    edm:isShownBy <assets/photographs/P7101565_thumbnail.jpg> ;
+    edm:dataProvider "Reprex B.V." .
