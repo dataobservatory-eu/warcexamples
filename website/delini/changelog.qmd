@@ -28,5 +28,6 @@ New resources added or changed
 | Resource | Change | Description |
 |---|---|---|
 | `index.html` | Changed | Corrected GitHub link |
+| `legal.html` | Legal | Add ISNI, correct typo |
 | `collection/index.html` | Added | Empty collection inventory |
 | `changelog.html` | Changed | Collection publication history |
