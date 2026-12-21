@@ -21,7 +21,8 @@
 <assets/photographs/P7101565_thumbnail.jpg>
     a edm:WebResource ;
     dc:format "image/jpeg" ;
-    dc:identifier "ISCC:IAAZQPREVLFFCDEQ" .
+    dc:identifier "ISCC:IAAZQPREVLFFCDEQ" ;
+    edm:rights <https://creativecommons.org/licenses/by-sa/4.0/> .
 
 <collection/EEAYPJZFVWLI4YLD/#aggregation>
     a ore:Aggregation ;

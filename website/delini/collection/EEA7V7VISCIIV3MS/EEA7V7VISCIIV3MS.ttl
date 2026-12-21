@@ -11,6 +11,7 @@
     dc:description "A photograph showing a detail of a pink, red and black tablet-woven sash (BDM zpn 8246), which, according to the inventory, was used as reins. It is exhibited in the bedroom of the Dēliņi farmhouse (BDM 8068). From the collection of the Ethnographic Open-Air Museum of Latvia."@en ;
     dc:identifier "ISCC:EEA7V7VISCIIV3MS" ;
     dc:type "Photograph"@en ;
+    dc:date "2026" ;
     dc:creator <https://reprexbase.eu/fu/Item:Q4785> ;
     dc:subject <https://reprexbase.eu/fu/Item:Q7355> ;
     dcterms:isPartOf <https://reprexbase.eu/fu/Item:Q7361> ;
