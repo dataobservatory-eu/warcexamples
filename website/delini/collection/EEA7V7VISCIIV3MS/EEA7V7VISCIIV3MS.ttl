@@ -17,7 +17,7 @@
     rdfs:seeAlso <https://reprexbase.eu/fu/Item:Q7366> ;
     edm:type "IMAGE" .
 
-<collection/EEA7V7VISCIIV3MS/P7101561_thumbnail.png>
+<assets/photographs/P7101561_thumbnail.png>
     a edm:WebResource ;
     dc:format "image/png" ;
     dc:identifier "ISCC:IAAVEPMP7DAIOFT3" ;
@@ -27,6 +27,6 @@
     a ore:Aggregation ;
     edm:aggregatedCHO <collection/EEA7V7VISCIIV3MS/#record> ;
     edm:isShownAt <collection/EEA7V7VISCIIV3MS/> ;
-    edm:isShownBy <collection/EEA7V7VISCIIV3MS/P7101561_thumbnail.png> ;
+    edm:isShownBy <assets/photographs/P7101561_thumbnail.png> ;
     edm:dataProvider "Reprex B.V." ;
     edm:rights <https://creativecommons.org/licenses/by-sa/4.0/> .
