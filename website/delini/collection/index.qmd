@@ -6,8 +6,10 @@ title: "Collection"
 
 This collection brings together photographic records documenting cultural heritage objects and archival materials associated with Dēliņi.
 
-Individual collection items will be introduced progressively, together with their documentary descriptions and digital representations.
+Individual collection items are introduced progressively, together with their documentary descriptions, digital representations and machine-readable metadata.
 
 ## Collection items
 
-The collection has been established but does not yet contain published items.
+- [Dēliņi farmhouse, frontal view with well](EEAYPJZFVWLI4YLD/index.qmd) — A view of the farmhouse built in 1884, presented as a JPEG photograph.
+- [Sash (BDM zpn 8246; detail)](EEA7V7VISCIIV3MS/index.qmd) — A detail of a tablet-woven sash exhibited in the farmhouse bedroom, presented as a PNG photograph.
+- [Bed (BDM 5746)](EEA7L4HYKKCT2HGB/index.qmd) — A photograph of the bed collected in Vidzeme and exhibited in the farmhouse bedroom, available in WebP and TIFF formats.
