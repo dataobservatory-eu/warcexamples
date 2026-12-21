@@ -4,9 +4,11 @@ title: "Bed (photo)"
 
 ![Bed displayed in the master bedroom](../../assets/photographs/P7101556_thumbnail.webp){fig-align="left"}
 
-A photograph of the bed (BDM 5746) exhibited in the master bedroom of the Dēliņi farmhouse (BDM 8068). The bed was collected in Vidzeme and is displayed with a colourful textile blanket typical of Northern Kurzeme, a mattress and a pillow. THe bed is held in the  collection of the Ethnographic Open-Air Museum of Latvia. The photograph is held in the [Collection of the Dēliņi Farmstead Digital Twin](https://reprexbase.eu/fu/Item:Q7361).
+A photograph of the bed (BDM 5746) exhibited in the master bedroom of the Dēliņi farmhouse (BDM 8068). The bed was collected in Vidzeme and is displayed with a colourful textile blanket typical of Northern Kurzeme, a mattress and a pillow. The bed is held in the  collection of the Ethnographic Open-Air Museum of Latvia. The photograph is held in the [Collection of the Dēliņi Farmstead Digital Twin](https://reprexbase.eu/fu/Item:Q7361).
 
 Photographer: Daniel Antal.
+
+Licence: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 ## Structured information
 
