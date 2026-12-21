@@ -23,7 +23,7 @@ Initial publication of the experimental collection without collection items.
 
 ## Version 0.2.0
 
-New resources added or changed 
+New resources added or changed:
 
 | Resource | Change | Description |
 |---|---|---|
