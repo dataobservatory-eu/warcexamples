@@ -23,11 +23,23 @@ Initial publication of the experimental collection without collection items.
 
 ## Version 0.2.0
 
-New resources added or changed:
+Introduction of three photographic collection items, four digital representations and their machine-readable descriptions using the Europeana Data Model (EDM).
 
 | Resource | Change | Description |
 |---|---|---|
-| `index.html` | Changed | Corrected GitHub link |
-| `legal.html` | Changed | Add ISNI, correct typo |
+| `index.html` | Changed | Corrected GitHub navigation link |
+| `legal.html` | Changed | Added publisher ISNI and corrected typo |
 | `collection/index.html` | Changed | Added collection items with links |
-| `changelog.html` | Changed | Collection publication history |
+| `changelog.html` | Changed | Updated collection publication history |
+| `collection/EEAYPJZFVWLI4YLD/index.html` | Added | Farmhouse photograph description |
+| `collection/EEA7V7VISCIIV3MS/index.html` | Added | Sash photograph description |
+| `collection/EEA7L4HYKKCT2HGB/index.html` | Added | Bed photograph description |
+| `assets/photographs/P7101565_thumbnail.jpg` | Added | Farmhouse JPEG representation |
+| `assets/photographs/P7101561_thumbnail.png` | Added | Sash PNG representation |
+| `assets/photographs/P7101556_thumbnail.webp` | Added | Bed WebP representation |
+| `assets/photographs/P7101556_thumbnail.tif` | Added | Downloadable bed TIFF representation |
+| `collection/EEAYPJZFVWLI4YLD/EEAYPJZFVWLI4YLD.ttl` | Added | Farmhouse EDM description |
+| `collection/EEA7V7VISCIIV3MS/EEA7V7VISCIIV3MS.ttl` | Added | Sash EDM description |
+| `collection/EEA7L4HYKKCT2HGB/EEA7L4HYKKCT2HGB.ttl` | Added | Bed EDM description |
+
+The photographic representations include ISCC Content-Codes and Instance-Codes to support independent identification and comparison of recovered archival content.

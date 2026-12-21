@@ -18,12 +18,14 @@
 <assets/photographs/P7101556_thumbnail.webp>
     a edm:WebResource ;
     dc:format "image/webp" ;
-    dc:identifier "ISCC:IAAZAWZF2IQZVFXH" .
+    dc:identifier "ISCC:IAAZAWZF2IQZVFXH" ;
+    edm:rights <https://creativecommons.org/licenses/by-sa/4.0/> .
 
 <assets/photographs/P7101556_thumbnail.tif>
     a edm:WebResource ;
     dc:format "image/tiff" ;
-    dc:identifier "ISCC:IAA7YAO3GV6HHAR4" .
+    dc:identifier "ISCC:IAA7YAO3GV6HHAR4" ;
+    edm:rights <https://creativecommons.org/licenses/by-sa/4.0/> .
 
 <collection/EEA7L4HYKKCT2HGB/#aggregation>
     a ore:Aggregation ;

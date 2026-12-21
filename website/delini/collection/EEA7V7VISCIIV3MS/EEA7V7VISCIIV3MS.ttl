@@ -29,5 +29,4 @@
     edm:aggregatedCHO <collection/EEA7V7VISCIIV3MS/#record> ;
     edm:isShownAt <collection/EEA7V7VISCIIV3MS/> ;
     edm:isShownBy <assets/photographs/P7101561_thumbnail.png> ;
-    edm:dataProvider "Reprex B.V." ;
-    edm:rights <https://creativecommons.org/licenses/by-sa/4.0/> .
+    edm:dataProvider "Reprex B.V." .
