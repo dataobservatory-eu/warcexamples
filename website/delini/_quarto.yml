@@ -28,7 +28,7 @@ website:
       - text: "![](assets/reprex-inverse.svg){width=24px}"
         href: https://reprex.nl/
       - icon: github
-        href: https://github.com/dataobservatory-eu/warcexample
+        href: https://github.com/dataobservatory-eu/warcexamples
 
 format:
   html:

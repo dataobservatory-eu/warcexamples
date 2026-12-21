@@ -27,6 +27,6 @@ New resources added or changed
 
 | Resource | Change | Description |
 |---|---|---|
-| `index.html` | Added | Collection homepage |
+| `index.html` | Changed | Corrected GitHub link |
 | `collection/index.html` | Added | Empty collection inventory |
 | `changelog.html` | Changed | Collection publication history |
