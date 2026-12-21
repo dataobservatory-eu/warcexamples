@@ -16,4 +16,4 @@ The photographic materials originate from documentary activities and have previo
 
 ## About the experiment
 
-The successive published states of this website are intended to be independently captured and preserved as web archives. The website and its archived representations form part of the experimental materials distributed through the `warcexample` R package.
+The successive published states of this website are intended to be independently captured and preserved as web archives. The website and its archived representations form part of the experimental materials distributed through the [warcexamples](https://github.com/dataobservatory-eu/warcexamples) R repository.
