@@ -10,6 +10,6 @@ Individual collection items are introduced progressively, together with their do
 
 ## Collection items
 
-- [Dēliņi farmhouse, frontal view with well](EEAYPJZFVWLI4YLD/index.qmd) — A view of the farmhouse built in 1884, presented as a JPEG photograph.
-- [Sash (BDM zpn 8246; detail)](EEA7V7VISCIIV3MS/index.qmd) — A detail of a tablet-woven sash exhibited in the farmhouse bedroom, presented as a PNG photograph.
-- [Bed (BDM 5746)](EEA7L4HYKKCT2HGB/index.qmd) — A photograph of the bed collected in Vidzeme and exhibited in the farmhouse bedroom, available in WebP and TIFF formats.
+- [Dēliņi farmhouse, frontal view with well (photo)](EEAYPJZFVWLI4YLD/index.qmd) — A view of the farmhouse built in 1884, presented as a JPEG photograph.
+- [Sash (photographic detail)](EEA7V7VISCIIV3MS/index.qmd) — A detail of a tablet-woven sash (BDM zpn 8246) exhibited in the farmhouse bedroom, presented as a PNG photograph.
+- [Bed (photo)](EEA7L4HYKKCT2HGB/index.qmd) — A photograph of the bed (BDM 5746) collected in Vidzeme and exhibited in the farmhouse bedroom, available in WebP and TIFF formats.

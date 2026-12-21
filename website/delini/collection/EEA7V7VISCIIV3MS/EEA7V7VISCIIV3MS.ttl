@@ -7,7 +7,7 @@
 
 <collection/EEA7V7VISCIIV3MS/#record>
     a edm:ProvidedCHO ;
-    dc:title "Sash (BDM zpn 8246; detail)"@en ;
+    dc:title "Sash (photographic detail)"@en ;
     dc:description "A photograph showing a detail of a pink, red and black tablet-woven sash (BDM zpn 8246), which, according to the inventory, was used as reins. It is exhibited in the bedroom of the Dēliņi farmhouse (BDM 8068). From the collection of the Ethnographic Open-Air Museum of Latvia."@en ;
     dc:identifier "ISCC:EEA7V7VISCIIV3MS" ;
     dc:type "Photograph"@en ;
@@ -29,4 +29,5 @@
     edm:aggregatedCHO <collection/EEA7V7VISCIIV3MS/#record> ;
     edm:isShownAt <collection/EEA7V7VISCIIV3MS/> ;
     edm:isShownBy <assets/photographs/P7101561_thumbnail.png> ;
-    edm:dataProvider "Reprex B.V." .
+    edm:dataProvider "Reprex B.V." ;
+    edm:rights <https://creativecommons.org/licenses/by-sa/4.0/> .

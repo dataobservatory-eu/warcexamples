@@ -6,10 +6,11 @@
 
 <collection/EEA7L4HYKKCT2HGB/#record>
     a edm:ProvidedCHO ;
-    dc:title "Bed (BDM 5746)"@en ;
-    dc:description "A photograph of the bed exhibited in the master bedroom of the Dēliņi farmhouse (BDM 8068). The bed was collected in Vidzeme and is displayed with a colourful textile blanket typical of Northern Kurzeme, a mattress and a pillow."@en ;
+    dc:title "Bed (photo)"@en ;
+    dc:description "A photograph of the bed (BDM 5746) exhibited in the master bedroom of the Dēliņi farmhouse (BDM 8068). The bed was collected in Vidzeme and is displayed with a colourful textile blanket typical of Northern Kurzeme, a mattress and a pillow."@en ;
     dc:identifier "ISCC:EEA7L4HYKKCT2HGB" ;
     dc:type "Photograph"@en ;
+    dc:date "2026";
     dc:creator <https://reprexbase.eu/fu/Item:Q4785> ;
     dc:subject "Bed (BDM 5746)"@en ;
     dcterms:isPartOf <https://reprexbase.eu/fu/Item:Q7361> ;
@@ -33,4 +34,5 @@
     edm:isShownAt <collection/EEA7L4HYKKCT2HGB/> ;
     edm:isShownBy <assets/photographs/P7101556_thumbnail.webp> ;
     edm:hasView <assets/photographs/P7101556_thumbnail.tif> ;
-    edm:dataProvider "Reprex B.V." .
+    edm:dataProvider "Reprex B.V." ;
+    edm:rights <https://creativecommons.org/licenses/by-sa/4.0/> .
